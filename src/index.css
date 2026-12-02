@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .app-shell {
+    min-height: auto;
+    background: #fff;
+  }
+
+  .no-print {
+    display: none;
+  }
+
+  .print-container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .print-grid {
+    display: block;
+  }
+
+  .print-preview-pane {
+    display: block;
+    position: static;
+    width: 100%;
+  }
+
+  .invoice-sheet {
+    aspect-ratio: 210 / 297;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 2.5rem;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .print-table-cell {
+    display: table-cell;
+  }
+}
